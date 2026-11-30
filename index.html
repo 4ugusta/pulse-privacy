@@ -3,94 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Pulse</title>
+    <title>Pulse Privacy Policy</title>
     <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
-            line-height: 1.6;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-            color: #333;
+        :root {
+            --bg: oklch(0.99 0.003 260);
+            --text: oklch(0.24 0.02 262);
+            --text2: oklch(0.45 0.02 262);
+            --line: oklch(0.24 0.02 262 / 0.12);
+            --accent: oklch(0.55 0.17 275);
         }
-        h1 { color: #e91e63; }
-        h2 { color: #555; margin-top: 30px; }
-        .last-updated { color: #666; font-size: 14px; }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: oklch(0.19 0.012 262);
+                --text: oklch(0.95 0.006 262);
+                --text2: oklch(0.76 0.015 262);
+                --line: oklch(0.95 0.006 262 / 0.12);
+                --accent: oklch(0.74 0.12 275);
+            }
+        }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text2);
+            font: 400 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        }
+        main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+        h1 { color: var(--text); font-size: 36px; line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 8px; }
+        h2 { color: var(--text); font-size: 22px; line-height: 1.2; margin: 44px 0 10px; }
+        h3 { color: var(--text); font-size: 17px; margin: 24px 0 6px; }
+        p, li { margin: 0 0 10px; }
+        ul { padding-left: 22px; margin: 0 0 10px; }
+        strong { color: var(--text); font-weight: 600; }
+        a { color: var(--accent); }
+        .updated { font-size: 15px; margin-bottom: 28px; }
+        table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 8px 0 12px; }
+        th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
+        th { color: var(--text); font-weight: 600; }
+        @media (max-width: 560px) {
+            table, thead, tbody, tr, th, td { display: block; }
+            thead { display: none; }
+            tr { border-bottom: 1px solid var(--line); padding: 10px 0; }
+            td { border: 0; padding: 2px 0; }
+            td:first-child { color: var(--text); font-weight: 600; }
+        }
     </style>
 </head>
 <body>
-    <h1>Privacy Policy</h1>
-    <p class="last-updated">Last updated: January 7, 2026</p>
+<main>
+    <h1>Pulse Privacy Policy</h1>
+    <p class="updated">Last updated: 30 November 2026</p>
 
-    <p>Pulse ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and share information when you use our mobile application.</p>
+    <p>Pulse is an app for two people who are together. It is made by 4UGUSTA Systems Private Limited, Gaya, Bihar, India ("we"). This policy says what Pulse collects, why, who sees it, and how to delete it.</p>
 
-    <h2>Information We Collect</h2>
+    <h2>What Pulse collects</h2>
 
-    <h3>Account Information</h3>
-    <p>When you create an account, we collect:</p>
-    <ul>
-        <li>Phone number (for authentication)</li>
-        <li>Name (optional display name)</li>
-        <li>Email address (optional)</li>
-    </ul>
+    <table>
+        <thead><tr><th>Data</th><th>Why</th><th>Who sees it</th></tr></thead>
+        <tbody>
+            <tr><td>Phone number, name, email (email is optional)</td><td>Your account and sign in</td><td>You, and your name is shown to people you connect with</td></tr>
+            <tr><td>Location, when you turn sharing on, with a history of places shared and places you stayed</td><td>Showing where you are and where you have been to the people you choose, and arrival alerts</td><td>Only the people you choose</td></tr>
+            <tr><td>Location during a trip you start ("On my way")</td><td>Telling your person how far away you are and when you arrive. A notification stays on screen while the trip runs, and it ends when you arrive or stop it</td><td>Only the person you are paired with</td></tr>
+            <tr><td>Menstrual cycle entries, if you use the cycle tracker</td><td>Predictions and reminders</td><td>You, and anyone you choose to share it with</td></tr>
+            <tr><td>Statuses, moods, heartbeats, notes and doodles, daily question answers, date ideas you like, planned dates</td><td>The features you use together</td><td>Only the person you are paired with. A date idea shows only when you both liked it</td></tr>
+            <tr><td>Premium purchase status</td><td>Turning Premium on</td><td>You. Payment is handled by Google Play; we receive a purchase token and its status, never your card details</td></tr>
+            <tr><td>Push notification token</td><td>Delivering notifications</td><td>Nobody; it is used only to send to your phone</td></tr>
+            <tr><td>Crash reports</td><td>Finding and fixing crashes</td><td>Us</td></tr>
+        </tbody>
+    </table>
 
-    <h3>Location Data</h3>
-    <p>With your permission, we collect location data to enable location sharing with your connected partner. You can disable location sharing at any time in the app settings. Location data is only shared with users you have explicitly connected with.</p>
-
-    <h3>Usage Data</h3>
-    <p>We automatically collect certain information about your device and how you use the app, including:</p>
-    <ul>
-        <li>Device type and operating system</li>
-        <li>App interactions and features used</li>
-        <li>Crash reports and performance data</li>
-    </ul>
-
-    <h2>How We Use Your Information</h2>
-    <p>We use the collected information to:</p>
-    <ul>
-        <li>Provide and maintain the app's features</li>
-        <li>Enable communication between connected users</li>
-        <li>Send push notifications (with your permission)</li>
-        <li>Improve app performance and fix bugs</li>
-        <li>Process in-app purchases</li>
-        <li>Display relevant advertisements (for free users)</li>
-    </ul>
-
-    <h2>Information Sharing</h2>
-    <p>We do not sell your personal information. We may share information with:</p>
-    <ul>
-        <li><strong>Connected Users:</strong> Your status, location (if enabled), and notifications are shared only with users you have accepted connections with.</li>
-        <li><strong>Service Providers:</strong> We use third-party services including Firebase (authentication, push notifications, analytics), Stripe (payment processing), and Google AdMob (advertising).</li>
-    </ul>
+    <p>Pulse does not use your location in the background except during a trip you started. It does not collect photos, contacts or your calendar.</p>
 
     <h2>Advertising</h2>
-    <p>Free users may see advertisements served by Google AdMob. AdMob may collect device information and use advertising IDs to show relevant ads. Premium subscribers do not see advertisements. You can opt out of personalized ads in your device settings.</p>
+    <p>If you do not have Premium, Pulse shows ads from Google AdMob. AdMob collects your IP address (which gives an approximate location), how you interact with ads, diagnostic information and your device's advertising ID, and uses them for advertising, measurement and fraud prevention. You can reset or delete your advertising ID, or turn off personalised ads, in your phone's Google settings. With Premium, Pulse shows no ads and the ads service is not used.</p>
 
-    <h2>Data Security</h2>
-    <p>We implement appropriate security measures to protect your information. All data transmission is encrypted using HTTPS. However, no method of electronic transmission is 100% secure.</p>
-
-    <h2>Data Retention</h2>
-    <p>We retain your data as long as your account is active. You can request deletion of your account and associated data by contacting us.</p>
-
-    <h2>Children's Privacy</h2>
-    <p>Pulse is not intended for children under 13. We do not knowingly collect information from children under 13.</p>
-
-    <h2>Your Rights</h2>
-    <p>You have the right to:</p>
+    <h2>Who we work with</h2>
+    <p>We do not sell your personal information. These services process data for Pulse:</p>
     <ul>
-        <li>Access your personal data</li>
-        <li>Correct inaccurate data</li>
-        <li>Delete your account and data</li>
-        <li>Opt out of location sharing</li>
-        <li>Disable push notifications</li>
+        <li><strong>Amazon Web Services</strong> (Mumbai, India): hosts the Pulse server and its database.</li>
+        <li><strong>Google Firebase</strong>: phone sign in, push notifications and crash reports.</li>
+        <li><strong>Google Play</strong>: Premium payments.</li>
+        <li><strong>Google Maps</strong>: drawing the map.</li>
+        <li><strong>Google AdMob</strong>: ads for people without Premium.</li>
     </ul>
 
-    <h2>Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy in the app.</p>
+    <h2>Security</h2>
+    <p>The app talks to Pulse only over HTTPS. The server accepts connections only from Amazon's network in front of it, and its settings and keys are stored encrypted. No system is perfectly secure.</p>
 
-    <h2>Contact Us</h2>
-    <p>If you have questions about this Privacy Policy, please contact us at:</p>
-    <p>Email: b.augusta1103@gmail.com</p>
+    <h2>How long we keep it</h2>
+    <p>We keep your data, including your location history and past trips, while your account exists. Daily backups of the database are kept for 30 days and then deleted.</p>
 
+    <h2>Deleting your account</h2>
+    <p>In the app: open <strong>Me</strong>, choose <strong>Delete account</strong> and confirm. Everything listed above is removed at once, including your sign in record, and the space you shared is deleted for both of you. Backups that still hold it roll off within 30 days.</p>
+    <p>Without the app: use <a href="https://d3bd21hgpxpcwt.cloudfront.net/account-deletion">the account deletion page</a>, and we will delete it within 7 days.</p>
+    <p>Deleting your account does not cancel a Premium subscription. Cancel it in Google Play, under Subscriptions.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+        <li>See and correct your profile in the app.</li>
+        <li>Stop sharing your location, or share it with fewer people, at any time.</li>
+        <li>Turn off notifications in your phone's settings.</li>
+        <li>Ask us for a copy of your data, or for its deletion, by email.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Pulse is not intended for children under 13, and we do not knowingly collect information from them. Our <a href="safety-standards.html">child safety standards</a> say how we act on any report.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, we will update it on this page and change the date at the top.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy or your data: <a href="mailto:b.augusta1103@gmail.com">b.augusta1103@gmail.com</a></p>
+</main>
 </body>
 </html>
